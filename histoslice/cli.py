@@ -16,8 +16,7 @@ from tqdm import tqdm
 from typing_extensions import Annotated
 
 from histoslice.api import slice_slide
-
-DEFAULT_START_METHOD = "spawn"
+from histoslice.functional._concurrent import DEFAULT_START_METHOD
 
 app = typer.Typer(
     name="histoslice", help="Tools for preprocessing histological slide images."
